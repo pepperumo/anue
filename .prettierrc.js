@@ -1,0 +1,28 @@
+module.exports = {
+  semi: true,
+  trailingComma: 'es5',
+  singleQuote: true,
+  printWidth: 100,
+  tabWidth: 2,
+  useTabs: false,
+  bracketSpacing: true,
+  arrowParens: 'avoid',
+  endOfLine: 'lf',
+  jsxSingleQuote: true,
+  bracketSameLine: false,
+  overrides: [
+    {
+      files: '*.{json,md}',
+      options: {
+        tabWidth: 2,
+      },
+    },
+    {
+      files: '*.{yml,yaml}',
+      options: {
+        tabWidth: 2,
+        singleQuote: false,
+      },
+    },
+  ],
+};
